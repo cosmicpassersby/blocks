@@ -1,0 +1,12 @@
+# Package managers
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+.svelte-kit
+build
+dist
+
+# Auto-generated
+*.min.js
+*.min.css

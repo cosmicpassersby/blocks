@@ -1,0 +1,4 @@
+{
+	"*.{js,ts,svelte}": ["oxlint --deny-warnings", "prettier --write"],
+	"*.{json,md,css,html}": ["prettier --write"]
+}
